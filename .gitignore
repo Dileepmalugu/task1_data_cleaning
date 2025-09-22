@@ -1,16 +1,1 @@
-# Python
-__pycache__/
-*.pyc
-
-# Virtual env
-venv/
-.env
-
-# Data files
-*.csv
-*.xlsx
-
-# OS files
-.DS_Store
-Thumbs.db
-"# Ignore Python and data files" 
+# Ignore Python and data files 
